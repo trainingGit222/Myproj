@@ -169,6 +169,19 @@ class _MyHomeState extends State<MyHome> {
                     style: TextStyle(color: Colors.white, fontSize: 20),
                   ),
                 ),
+                SizedBox(height: 10),
+                ElevatedButton(
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Color(0xFF0a0a0a),
+                  ),
+                  onPressed: () {
+                    Get.find<GetDataController>().getDataFromDatabase();
+                  },
+                  child: Text(
+                    'Get Data',
+                    style: TextStyle(color: Colors.white, fontSize: 20),
+                  ),
+                ),
               ],
             ),
           ),
